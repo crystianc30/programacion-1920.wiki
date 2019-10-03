@@ -1,5 +1,5 @@
 # Conociendo uso de GIT
-
+![LOJA](https://raw.githubusercontent.com/crystianc30/programacion-1920/master/lojagit.jpg)
 ## Listado de comandos principales
 
 * git clone [direccion del repositorio] - Clonar repositorio
