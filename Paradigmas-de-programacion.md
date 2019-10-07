@@ -1,1 +1,1 @@
-deber
+# Paradigmas de programación
