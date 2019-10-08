@@ -1,5 +1,5 @@
 # Paradigmas de programación
-
+![paradigmas](https://raw.githubusercontent.com/crystianc30/programacion-1920/master/PARADIGMASutpl.jpg)
 
    * Un paradigma de programación se refiere a la forma en que un programador o un conjunto de programadores dan solución a uno o varios problemas claramente definidos. En este sentido, representa una manera particular de ofrecer soluciones.
    * Un paradigma de programación indica un método de realizar cómputos y la manera en que se deben estructurar y organizar tareas que debe llevar a cabo un programa.
@@ -56,6 +56,7 @@ BASIC, PASCAL, C, ADA.
      1. Las variables se encuentran ligadas a las operaciones que proporcionan sus valores. Un cambio de valor de una variable se propaga a todas las operaciones en que participa.
      1. Las hojas de cálculo se basan en este modelo.
      1. Lenguajes representativos: Simulink, Oz, Clojure.
+
 
 
 
