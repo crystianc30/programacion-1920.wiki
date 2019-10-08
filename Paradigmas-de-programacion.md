@@ -57,6 +57,10 @@ BASIC, PASCAL, C, ADA.
      1. Las hojas de cálculo se basan en este modelo.
      1. Lenguajes representativos: Simulink, Oz, Clojure.
 
+* ## Bibliografías
+
+        * https://www.infor.uva.es/~cvaca/asigs/docpar/intro.pdf
+        * https://www.significados.com/paradigma/
 
 
 
