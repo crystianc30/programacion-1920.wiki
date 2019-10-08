@@ -1,6 +1,7 @@
 # Paradigmas de programación
-<img src="https://raw.githubusercontent.com/crystianc30/programacion-1920/master/PARADIGMASutpl.jpg" width="500">
 
+
+   * Un paradigma de programación se refiere a la forma en que un programador o un conjunto de programadores dan solución a uno o varios problemas claramente definidos. En este sentido, representa una manera particular de ofrecer soluciones.
    * Un paradigma de programación indica un método de realizar cómputos y la manera en que se deben estructurar y organizar tareas que debe llevar a cabo un programa.
    * Los lenguajes de programación suelen implementar, a menudo de forma parcial, varios paradigmas.
 
