@@ -29,12 +29,11 @@ BASIC, PASCAL, C, ADA.
       * Tipado debil.
       * Meta-programación
     5. Familia ML (Miranda, Haskell, Scala):
-
-      * Sistema estricto de tipos (tipado algebraico)
-      * Concordacia de patrones.
-      * Transparencia referencial.
-      * Evaluación perezosa (estructura de datos infinitas)
-   
-
-
+       * Sistema estricto de tipos (**tipado algebraico**)
+       * Concordacia de patrones.
+       * Transparencia referencial.
+       * Evaluacion perezosa (estructura de datos infinitas)
+* ### Programación Lógica
+     1. Basado en la lógica de predicados de primer orden.
+     
 
